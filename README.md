@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://sosnotebookinformatica.com.br"><img src="https://img.shields.io/badge/Site-sosnotebookinformatica.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
   <a href="https://www.instagram.com/sosinformatica_sosnotebookitz/"><img src="https://img.shields.io/badge/Instagram-@sosinformatica__sosnotebookitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/sosnotebookserviceitz/"><img src="https://img.shields.io/badge/Instagram-@sosnotebookserviceitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
