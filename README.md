@@ -31,7 +31,5 @@ Here are some ideas to get you started:
 - HTML + CSS + Javascript
 - Lua
 - Java
-
-#### 🤔 I’m looking for help with
-
 - React
+- TypeScript
