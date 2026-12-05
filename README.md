@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Wandson13&bg_color=0d1117&color=c9d1d9&line=3355e6&point=ffffff&area=true&area_color=2a31aa&hide_border=true" alt="Gráfico de atividade" width="100%" />
+  <img src="https://ghchart.rshah.org/2A31AA/Wandson13" alt="Calendário de contribuições" width="100%" />
 </p>
 
 <!-- Rodapé -->
