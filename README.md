@@ -1,35 +1,32 @@
-
-<!--
-**Wandson13/Wandson13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-### Hi there 👋
-
-<div align="center">
-<img alt="Wandson github stats" height="210" src="https://github-readme-stats.vercel.app/api?username=Wandson13&theme=merko&show_icons=true&hide_border=true" />
-  
-<img alt="Wandson github stats" height="210" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wandson13&theme=merko&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Wandson13&theme=merko&hide_border=true&date_format=j%20M%5B%20Y%5D"/>
-</div>
-
-#### 🔭 I’m currently working on
-
-- HTML + CSS + Javascript
-- Lua
-- Java
-- React
-- TypeScript
+<!-- Cabeçalho -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2585,50:2a31aa,100:3355e6&height=190&section=header&text=Wandson%20Aguiar&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=SOS%20Notebook%20e%20Inform%C3%A1tica%20%C2%B7%20Imperatriz%20-%20MA&descAlignY=58&descSize=16" alt="Wandson Aguiar" width="100%" />
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=560&lines=Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criando+o+SOS+System%2C+o+sistema+da+minha+loja;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
+</p>
+<p align="center">
+  <a href="https://sosnotebookinformatica.com.br"><img src="https://img.shields.io/badge/Site-sosnotebookinformatica.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
+  <a href="https://www.instagram.com/sosinformatica_sosnotebookitz/"><img src="https://img.shields.io/badge/Instagram-@sosinformatica__sosnotebookitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+---
+👋 Sobre mim
+🔧 Desenvolvedor da SOS Notebook e Informática, assistência técnica e loja de informática em Imperatriz (MA).
+🖥️ Criei o SOS System, o sistema que hoje roda a loja: ordens de serviço, estoque, vendas, caixa, financeiro, fiscal e loja virtual.
+🛒 Loja virtual ligada ao sistema: preço, estoque e pedidos do site num lugar só.
+🌱 Sempre aprendendo e melhorando um pouco a cada versão.
+🛠️ Tecnologias
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,postgres,tauri,cloudflare,git,github,lua,java&perline=7" alt="Tecnologias" />
+</p>
+📊 Atividade no GitHub
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Wandson13&theme=tokyonight&hide_border=true&background=0D1117&ring=3355E6&fire=3355E6&currStreakLabel=3355E6&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Wandson13&bg_color=0d1117&color=c9d1d9&line=3355e6&point=ffffff&area=true&area_color=2a31aa&hide_border=true" alt="Gráfico de atividade" width="100%" />
+</p>
+<!-- Rodapé -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3355e6,50:2a31aa,100:1e2585&height=110&section=footer" alt="" width="100%" />
+</p>
