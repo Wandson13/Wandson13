@@ -1,11 +1,10 @@
-[README.md](https://github.com/user-attachments/files/35924695/README.md)
 <!-- Cabeçalho -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2585,50:2a31aa,100:3355e6&height=190&section=header&text=Wandson%20Aguiar&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=SOS%20Notebook%20e%20Inform%C3%A1tica%20%C2%B7%20Imperatriz%20-%20MA&descAlignY=58&descSize=16" alt="Wandson Aguiar" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=560&lines=Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criando+o+SOS+System%2C+o+sistema+da+minha+loja;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=560&lines=Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criando+o+SOS+System%2C+o+sistema+da+SOS+Notebook+e+Informática;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
 </p>
 
 <p align="center">
