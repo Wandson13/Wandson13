@@ -22,6 +22,14 @@
 - 🛒 Loja virtual ligada ao sistema: preço, estoque e pedidos do site num lugar só.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
 
+### 🚀 Projetos
+
+| Projeto | O que é |
+| --- | --- |
+| 🖥️ **SOS System** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
+| 🛒 **Loja virtual** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
+| 🔎 **Consulta da OS** | O cliente acompanha o reparo pelo celular com um QR code impresso na OS. |
+
 ### 🛠️ Tecnologias
 
 <p align="center">
