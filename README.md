@@ -19,7 +19,6 @@
 
 - 💼 **Desenvolvedor e Gerente** da **SOS Notebook e Informática**, assistência técnica e loja de informática em Imperatriz (MA).
 - 🖥️ Criei o **SOS System**, o sistema que hoje roda a loja: ordens de serviço, estoque, vendas, caixa, financeiro, fiscal e loja virtual.
-- 🛒 Loja virtual ligada ao sistema: preço, estoque e pedidos do site num lugar só.
 - 📚 Criei o **WAFic**, app (Android e site) para ler fanfics do AO3 traduzidas automaticamente para o português.
 - 📺 Criei o **WATV**, player de IPTV (listas M3U e Xtream) para Android, Android TV, TV LG, Windows e navegador.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
@@ -28,8 +27,8 @@
 
 | Projeto | O que é |
 | --- | --- |
-| 🖥️ **SOS System** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
-| 🛒 **Loja virtual** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
+| 🖥️ **[SOS System](https://sosnotebookinformatica.com.br/sos-system)** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
+| 🛒 **[Loja virtual](https://sosnotebookinformatica.com.br)** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
 | 🔎 **Consulta da OS** | O cliente acompanha o reparo pelo celular com um QR code impresso na OS. |
 | 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
 | 📺 **[WATV](https://wandson13.github.io/watv/)** | Player de IPTV para Android, Android TV, TV LG, Windows e navegador: canais ao vivo com guia (EPG), filmes e séries, perfis, controle dos pais, multitela e painel de administração. |
