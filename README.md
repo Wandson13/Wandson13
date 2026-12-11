@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Criei+o+WATV%2C+player+de+IPTV+para+celular%2C+TV+e+computador;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
 </p>
 
 <p align="center">
@@ -21,6 +21,7 @@
 - 🖥️ Criei o **SOS System**, o sistema que hoje roda a loja: ordens de serviço, estoque, vendas, caixa, financeiro, fiscal e loja virtual.
 - 🛒 Loja virtual ligada ao sistema: preço, estoque e pedidos do site num lugar só.
 - 📚 Criei o **WAFic**, app (Android e site) para ler fanfics do AO3 traduzidas automaticamente para o português.
+- 📺 Criei o **WATV**, player de IPTV (listas M3U e Xtream) para Android, Android TV, TV LG, Windows e navegador.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
 
 ### 🚀 Projetos
@@ -31,6 +32,7 @@
 | 🛒 **Loja virtual** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
 | 🔎 **Consulta da OS** | O cliente acompanha o reparo pelo celular com um QR code impresso na OS. |
 | 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
+| 📺 **[WATV](https://wandson13.github.io/watv/)** | Player de IPTV para Android, Android TV, TV LG, Windows e navegador: canais ao vivo com guia (EPG), filmes e séries, perfis, controle dos pais, multitela e painel de administração. |
 
 ### 📈 Em números
 
@@ -43,7 +45,7 @@
 ### 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,postgres,tauri,cloudflare,git,github,lua,java&perline=7" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,flutter,dart,postgres,supabase,tauri,cloudflare,git,github,lua,java&perline=9" alt="Tecnologias" />
 </p>
 
 ### 📊 Atividade no GitHub
