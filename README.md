@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
 </p>
 
 <p align="center">
@@ -20,6 +20,7 @@
 - 💼 **Desenvolvedor e Gerente** da **SOS Notebook e Informática**, assistência técnica e loja de informática em Imperatriz (MA).
 - 🖥️ Criei o **SOS System**, o sistema que hoje roda a loja: ordens de serviço, estoque, vendas, caixa, financeiro, fiscal e loja virtual.
 - 🛒 Loja virtual ligada ao sistema: preço, estoque e pedidos do site num lugar só.
+- 📚 Criei o **WAFic**, app (Android e site) para ler fanfics do AO3 traduzidas automaticamente para o português.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
 
 ### 🚀 Projetos
@@ -29,6 +30,7 @@
 | 🖥️ **SOS System** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
 | 🛒 **Loja virtual** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
 | 🔎 **Consulta da OS** | O cliente acompanha o reparo pelo celular com um QR code impresso na OS. |
+| 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
 
 ### 📈 Em números
 
