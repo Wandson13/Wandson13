@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://sosnotebookinformatica.com.br"><img src="https://img.shields.io/badge/Site-sosnotebookinformatica.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SOS NOTEBOOK E INFORMATICA" /></a>
-  <a href="https://watvplay.com.br/baixar"><img src="https://img.shields.io/badge/Site-watvplay.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WATV" /></a>
-  <a href="https://www.instagram.com/sosinformatica_sosnotebookitz/"><img src="https://img.shields.io/badge/Instagram-@sosinformatica__sosnotebookitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.instagram.com/sosnotebookserviceitz/"><img src="https://img.shields.io/badge/Instagram-@sosnotebookserviceitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://sosnotebookinformatica.com.br"><img src="https://img.shields.io/badge/Site-sosnotebookinformatica.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site da SOS Notebook e Informática" /></a>
+  <a href="https://watvplay.com.br/baixar"><img src="https://img.shields.io/badge/Site-watvplay.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site do WATV" /></a>
+  <a href="https://www.instagram.com/sosinformatica_sosnotebookitz/"><img src="https://img.shields.io/badge/Instagram-@sosinformatica__sosnotebookitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram da SOS Informática" /></a>
+  <a href="https://www.instagram.com/sosnotebookserviceitz/"><img src="https://img.shields.io/badge/Instagram-@sosnotebookserviceitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram da SOS Notebook Service" /></a>
 </p>
 
 ---
@@ -44,7 +44,7 @@
 ### 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,flutter,dart,postgres,supabase,tauri,cloudflare,git,github,lua,java&perline=9" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,flutter,dart,postgres,supabase,tauri,cloudflare,git,github,lua,java&perline=9" alt="Tecnologias que uso" />
 </p>
 
 ### 📊 Atividade no GitHub
