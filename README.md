@@ -29,7 +29,6 @@
 | --- | --- |
 | 🖥️ **[SOS System](https://sosnotebookinformatica.com.br/sos-system)** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
 | 🛒 **[Loja virtual](https://sosnotebookinformatica.com.br)** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
-| 🔎 **Consulta da OS** | O cliente acompanha o reparo pelo celular com um QR code impresso na OS. |
 | 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
 | 📺 **[WATV](https://watvplay.com.br/baixar)** | Player de IPTV para Android, Android TV, TV LG, Windows e navegador: canais ao vivo com guia (EPG), filmes e séries, perfis, controle dos pais, multitela e painel de administração. |
 
