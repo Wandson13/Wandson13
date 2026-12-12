@@ -38,7 +38,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Desde-2010-2A31AA?style=for-the-badge" alt="Desde 2010" />
   <img src="https://img.shields.io/badge/Ordens_de_servi%C3%A7o-53_mil%2B-3355E6?style=for-the-badge" alt="53 mil+ ordens de serviço" />
-  <img src="https://img.shields.io/badge/Vers%C3%B5es_do_SOS_System-110%2B-1E2585?style=for-the-badge" alt="110+ versões" />
+  <img src="https://img.shields.io/badge/Vers%C3%B5es_do_SOS_System-180%2B-1E2585?style=for-the-badge" alt="180+ versões" />
 </p>
 
 ### 🛠️ Tecnologias
