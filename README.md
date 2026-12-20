@@ -4,12 +4,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Criei+o+WATV%2C+player+de+IPTV+para+celular%2C+TV+e+computador;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Criei+o+WATV%2C+player+de+IPTV+para+celular%2C+TV+e+computador;Criei+o+WADesk%2C+acesso+remoto+para+Windows;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
 </p>
 
 <p align="center">
   <a href="https://sosnotebookinformatica.com.br"><img src="https://img.shields.io/badge/Site-sosnotebookinformatica.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site da SOS Notebook e Informática" /></a>
   <a href="https://watvplay.com.br/baixar"><img src="https://img.shields.io/badge/Site-watvplay.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site do WATV" /></a>
+  <a href="https://github.com/Wandson13/wadesk-releases/releases/latest"><img src="https://img.shields.io/badge/Baixar-WADesk-E8492C?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o WADesk" /></a>
   <a href="https://www.instagram.com/sosinformatica_sosnotebookitz/"><img src="https://img.shields.io/badge/Instagram-@sosinformatica__sosnotebookitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram da SOS Informática" /></a>
   <a href="https://www.instagram.com/sosnotebookserviceitz/"><img src="https://img.shields.io/badge/Instagram-@sosnotebookserviceitz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram da SOS Notebook Service" /></a>
 </p>
@@ -22,6 +23,7 @@
 - 🖥️ Criei o **SOS System**, o sistema que hoje roda a loja: ordens de serviço, estoque, vendas, caixa, financeiro, fiscal e loja virtual.
 - 📚 Criei o **WAFic**, app (Android e site) para ler fanfics do AO3 traduzidas automaticamente para o português.
 - 📺 Criei o **WATV**, player de IPTV (listas M3U e Xtream) para Android, Android TV, TV LG, Windows e navegador.
+- 🖱️ Criei o **WADesk**, programa de acesso remoto para Windows, no estilo AnyDesk e TeamViewer, para dar suporte aos clientes à distância.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
 
 ### 🚀 Projetos
@@ -32,6 +34,7 @@
 | 🛒 **[Loja virtual](https://sosnotebookinformatica.com.br)** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
 | 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
 | 📺 **[WATV](https://watvplay.com.br/baixar)** | Player de IPTV para Android, Android TV, TV LG, Windows e navegador: canais ao vivo com guia (EPG), filmes e séries, perfis, controle dos pais, multitela e painel de administração. |
+| 🖱️ **[WADesk](https://github.com/Wandson13/wadesk-releases/releases/latest)** | Acesso remoto para Windows, no estilo AnyDesk e TeamViewer: conexão por ID e senha, controle de mouse e teclado, transferência de arquivos, conexão direta e criptografada entre os computadores e atualização automática. |
 
 ### 📈 Em números
 
@@ -44,7 +47,7 @@
 ### 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,flutter,dart,postgres,supabase,tauri,cloudflare,git,github,lua,java&perline=9" alt="Tecnologias que uso" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,flutter,dart,postgres,supabase,tauri,electron,cloudflare,git,github,lua,java&perline=9" alt="Tecnologias que uso" />
 </p>
 
 ### 📊 Atividade no GitHub
