@@ -4,10 +4,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Criei+o+WATV%2C+player+de+IPTV+para+celular%2C+TV+e+computador;Criei+o+WADesk%2C+acesso+remoto+para+Windows;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=3355E6&center=true&vCenter=true&width=760&lines=Desenvolvedor+e+Gerente+da+SOS+Notebook+e+Inform%C3%A1tica;Assist%C3%AAncia+t%C3%A9cnica+e+loja+de+inform%C3%A1tica+desde+2010;Criei+o+SOS+System%2C+o+sistema+de+gest%C3%A3o+da+SOS+Notebook+e+Inform%C3%A1tica;Criei+o+WAFic%2C+app+de+fanfics+traduzidas+para+o+portugu%C3%AAs;Criei+o+WATV%2C+player+de+IPTV+para+celular%2C+TV+e+computador;Criei+o+WADesk%2C+acesso+remoto+para+Windows;Criei+o+WaCard%2C+jogo+de+paci%C3%AAncia+com+n%C3%ADveis+e+duelos;Tecnologia+para+seguir+em+frente" alt="Apresentação" />
 </p>
 
 <p align="center">
+  <a href="https://wacard.wandson.workers.dev"><img src="https://img.shields.io/badge/Jogar-WaCard-E8432F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Jogar o WaCard" /></a>
   <a href="https://sosnotebookinformatica.com.br"><img src="https://img.shields.io/badge/Site-sosnotebookinformatica.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site da SOS Notebook e Informática" /></a>
   <a href="https://watvplay.com.br/baixar"><img src="https://img.shields.io/badge/Site-watvplay.com.br-2A31AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site do WATV" /></a>
   <a href="https://github.com/Wandson13/wadesk-releases/releases/latest"><img src="https://img.shields.io/badge/Baixar-WADesk-E8492C?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o WADesk" /></a>
@@ -17,6 +18,32 @@
 
 ---
 
+### ⭐ Em destaque: WaCard
+
+<p align="center">
+  <a href="https://wacard.wandson.workers.dev"><img src="imagens/wacard/capa.webp" alt="WaCard: paciência com níveis, jogo diário e duelos entre amigos" width="100%" /></a>
+</p>
+
+<p align="center">
+  <b>Meu jogo de paciência, grátis para jogar no navegador.</b><br />
+  200 níveis em 20 mundos, uma partida nova por dia e duelo ao vivo com os amigos.<br />
+  Tem também Spider, FreeCell, Pirâmide e TriPeaks, ranking, ligas e álbum de figurinhas.
+</p>
+
+<p align="center">
+  <a href="https://wacard.wandson.workers.dev"><img src="imagens/wacard/selo-jogar.webp" alt="Jogar agora" height="40" /></a><br />
+  <sub>Em português, inglês e espanhol. Versão para Android em teste.</sub>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="imagens/wacard/inicio.webp" alt="Tela de início do WaCard" /><br /><b>Início</b></td>
+    <td align="center" width="25%"><img src="imagens/wacard/partida.webp" alt="Partida de paciência no WaCard" /><br /><b>Partida</b></td>
+    <td align="center" width="25%"><img src="imagens/wacard/niveis.webp" alt="Mapa de níveis do WaCard" /><br /><b>Mapa de níveis</b></td>
+    <td align="center" width="25%"><img src="imagens/wacard/ranking.webp" alt="Ranking do jogo diário do WaCard" /><br /><b>Ranking</b></td>
+  </tr>
+</table>
+
 ### 👋 Sobre mim
 
 - 💼 **Desenvolvedor e Gerente** da **SOS Notebook e Informática**, assistência técnica e loja de informática em Imperatriz (MA).
@@ -24,12 +51,14 @@
 - 📚 Criei o **WAFic**, app (Android e site) para ler fanfics do AO3 traduzidas automaticamente para o português.
 - 📺 Criei o **WATV**, player de IPTV (listas M3U e Xtream) para Android, Android TV, TV LG, Windows e navegador.
 - 🖱️ Criei o **WADesk**, programa de acesso remoto para Windows, no estilo AnyDesk e TeamViewer, para dar suporte aos clientes à distância.
+- 🃏 Criei o **WaCard**, jogo de paciência com níveis, jogo diário e duelos, para navegador e Android.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
 
 ### 🚀 Projetos
 
 | Projeto | O que é |
 | --- | --- |
+| 🃏 **[WaCard](https://wacard.wandson.workers.dev)** | Jogo de paciência para navegador e Android (em teste): 200 níveis, jogo diário, Modo Poderes, Spider e FreeCell, duelo ao vivo, ligas, ranking e skins. O servidor confere cada partida antes de aceitar os pontos. |
 | 🖥️ **[SOS System](https://sosnotebookinformatica.com.br/sos-system)** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
 | 🛒 **[Loja virtual](https://sosnotebookinformatica.com.br)** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
 | 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
