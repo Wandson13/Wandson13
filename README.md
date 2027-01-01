@@ -26,8 +26,9 @@
 
 <p align="center">
   <b>Meu jogo de paciência, grátis para jogar no navegador.</b><br />
-  200 níveis em 20 mundos, uma partida nova por dia e duelo ao vivo com os amigos.<br />
-  Tem também Spider, FreeCell, Pirâmide e TriPeaks, ranking, ligas e álbum de figurinhas.
+  250 níveis em 25 mundos, chefes, histórias em 3D e uma partida nova por dia.<br />
+  Com os amigos: duelo ao vivo, torneio de oito, partida em dupla, ranking e ligas.<br />
+  Tem também Spider, FreeCell, Pirâmide e TriPeaks, cartas raras em ouro e álbuns de figurinhas.
 </p>
 
 <p align="center">
@@ -40,9 +41,21 @@
     <td align="center" width="25%"><img src="imagens/wacard/inicio.webp" alt="Tela de início do WaCard" /><br /><b>Início</b></td>
     <td align="center" width="25%"><img src="imagens/wacard/partida.webp" alt="Partida de paciência no WaCard" /><br /><b>Partida</b></td>
     <td align="center" width="25%"><img src="imagens/wacard/niveis.webp" alt="Mapa de níveis do WaCard" /><br /><b>Mapa de níveis</b></td>
-    <td align="center" width="25%"><img src="imagens/wacard/ranking.webp" alt="Ranking do jogo diário do WaCard" /><br /><b>Ranking</b></td>
+    <td align="center" width="25%"><img src="imagens/wacard/historias.webp" alt="História em 3D do WaCard, com o Tucano e o Gato" /><br /><b>Histórias em 3D</b></td>
   </tr>
 </table>
+
+<details>
+<summary><b>Ver mais telas do WaCard</b></summary>
+<br />
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="imagens/wacard/chefe.webp" alt="Desafio do chefe Coringa no WaCard" /><br /><b>Chefes</b></td>
+    <td align="center" width="33%"><img src="imagens/wacard/ranking.webp" alt="Ranking do jogo diário do WaCard" /><br /><b>Ranking</b></td>
+    <td align="center" width="33%"><img src="imagens/wacard/raras.webp" alt="Coleção de cartas raras do WaCard" /><br /><b>Cartas raras</b></td>
+  </tr>
+</table>
+</details>
 
 ### 👋 Sobre mim
 
@@ -51,14 +64,14 @@
 - 📚 Criei o **WAFic**, app (Android e site) para ler fanfics do AO3 traduzidas automaticamente para o português.
 - 📺 Criei o **WATV**, player de IPTV (listas M3U e Xtream) para Android, Android TV, TV LG, Windows e navegador.
 - 🖱️ Criei o **WADesk**, programa de acesso remoto para Windows, no estilo AnyDesk e TeamViewer, para dar suporte aos clientes à distância.
-- 🃏 Criei o **WaCard**, jogo de paciência com níveis, jogo diário e duelos, para navegador e Android.
+- 🃏 Criei o **WaCard**, jogo de paciência com 250 níveis, personagens e histórias em 3D, jogo diário e duelos, para navegador e Android.
 - 🌱 Sempre aprendendo e melhorando um pouco a cada versão.
 
 ### 🚀 Projetos
 
 | Projeto | O que é |
 | --- | --- |
-| 🃏 **[WaCard](https://wacard.wandson.workers.dev)** | Jogo de paciência para navegador e Android (em teste): 200 níveis, jogo diário, Modo Poderes, Spider e FreeCell, duelo ao vivo, ligas, ranking e skins. O servidor confere cada partida antes de aceitar os pontos. |
+| 🃏 **[WaCard](https://wacard.wandson.workers.dev)** | Jogo de paciência para navegador e Android (em teste): 250 níveis, chefes, histórias e personagens em 3D, jogo diário, Modo Poderes, Spider e FreeCell, duelo ao vivo, torneios, ligas e ranking. O servidor confere cada partida antes de aceitar os pontos. |
 | 🖥️ **[SOS System](https://sosnotebookinformatica.com.br/sos-system)** | Sistema de gestão da SOS Notebook e Informática: OS, estoque, vendas, caixa, financeiro, fiscal, celular da bancada e chat da equipe. |
 | 🛒 **[Loja virtual](https://sosnotebookinformatica.com.br)** | E-commerce da loja ligado ao SOS System: preço, estoque, promoções e pedidos do site num lugar só. |
 | 📚 **[WAFic](https://wafic.wandson.workers.dev)** | App Android e site para ler fanfics do AO3 traduzidas para o português: biblioteca e estantes, progresso sincronizado, metas de leitura, dicionário, widget na tela inicial e leitura em dupla. |
